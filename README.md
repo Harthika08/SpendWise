@@ -24,6 +24,8 @@ visualizations and expense reports.
 - Downloadable CSV expense reports
 - Permanent local storage using SQLite
 - Session-based public demo mode
+- Start Fresh option for personalized expense tracking
+- Reload fictional sample data for demonstration
 
 ## Tech Stack
 
