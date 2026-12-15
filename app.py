@@ -31,7 +31,9 @@ else:
         delete_expense,
         create_budget_table,
         save_budget,
-        get_budget
+        get_budget,
+        start_fresh,
+        load_sample_data
     )
 
 # ---------------- PAGE CONFIGURATION ----------------
@@ -67,6 +69,28 @@ else:
         "Sample data is fictional. Changes may be lost "
         "when the session ends."
     )
+
+    # Demo control buttons
+    st.sidebar.subheader("Demo Controls")
+
+    st.sidebar.button(
+        "Start Fresh",
+        on_click=start_fresh,
+        use_container_width=True
+    )
+
+    st.sidebar.button(
+        "Load Sample Data",
+        on_click=load_sample_data,
+        use_container_width=True
+    )
+
+    st.sidebar.caption(
+        "These buttons replace all expenses and budgets "
+        "in your current demo session."
+    )
+
+    st.sidebar.divider()
 
 # Month selection
 month = st.sidebar.selectbox(
