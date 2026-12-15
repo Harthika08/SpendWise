@@ -7,6 +7,11 @@ monthly budgets and analyze their spending habits.
 The application provides a user-friendly dashboard, interactive
 visualizations and expense reports.
 
+## 🌐 Live Demo
+
+[Launch SpendWise](https://spendwisegit-i8wmg6zn47tvbt299vxjw5.streamlit.app/)
+
+
 ## Features
 
 - Add, edit and delete expenses
@@ -47,7 +52,7 @@ Student_Expense_Tracker/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SpendWise.git
+git clone https://github.com/Harthika08/SpendWise.git
 ```
 
 ### 2. Navigate to the project directory
