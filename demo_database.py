@@ -79,3 +79,42 @@ def save_budget(month, year, amount):
 def get_budget(month, year):
 
     return st.session_state.demo_budgets.get((month, year), 0.0)
+# Clear old widget values
+def reset_widgets():
+
+    prefixes = (
+        "budget_",
+        "date_",
+        "description_",
+        "category_",
+        "amount_",
+        "delete_"
+    )
+
+    for key in list(st.session_state.keys()):
+        if key.startswith(prefixes):
+            del st.session_state[key]
+
+
+# Start with an empty expense tracker
+def start_fresh():
+
+    st.session_state.demo_expenses = []
+
+    st.session_state.demo_budgets = {}
+
+    st.session_state.next_id = 1
+
+    reset_widgets()
+
+
+# Restore fictional sample data
+def load_sample_data():
+
+    st.session_state.pop("demo_expenses", None)
+    st.session_state.pop("demo_budgets", None)
+
+    create_table()
+    create_budget_table()
+
+    reset_widgets()
